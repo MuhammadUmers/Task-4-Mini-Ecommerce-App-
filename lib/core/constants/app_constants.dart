@@ -1,4 +1,3 @@
-// lib/core/constants/app_constants.dart
 class AppConstants {
   // App Info
   static const String appName = 'Mini Ecommerce';

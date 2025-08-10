@@ -1,4 +1,3 @@
-// lib/data/models/order.dart
 import 'cart_item.dart';
 
 class Order {

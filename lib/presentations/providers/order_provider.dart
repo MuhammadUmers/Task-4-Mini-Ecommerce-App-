@@ -1,4 +1,3 @@
-// lib/presentation/providers/order_provider.dart
 import 'package:flutter/foundation.dart';
 import '../../data/models/order.dart';
 import '../../data/models/cart_item.dart';

@@ -1,4 +1,3 @@
-// lib/data/repositories/order_repository.dart
 import '../models/order.dart';
 import 'package:miniecommerceapp/data/services/storage_services.dart';
 import '../../core/constants/app_constants.dart';
@@ -88,11 +87,8 @@ class OrderRepository {
       final completedOrders = orders.where(
             (order) => order.status == AppConstants.orderStatusDelivered,
       );
-
-      // Since order.total is FutureOr<double>, we need to handle it properly
       double totalSum = 0.0;
       for (final order in completedOrders) {
-        // Await the total to ensure we get the actual double value
         final orderTotal = await order.total;
         totalSum += orderTotal;
       }

@@ -1,4 +1,3 @@
-// lib/routes/app_routes.dart
 import 'package:flutter/material.dart';
 import '../presentations/screen/auth/login_screen.dart';
 import '../presentations/screen/home/home_screen.dart';

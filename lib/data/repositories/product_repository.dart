@@ -1,4 +1,3 @@
-// lib/data/repositories/product_repository.dart
 import 'dart:convert';
 import '../models/product.dart';
 import 'package:miniecommerceapp/data/services/api_services.dart';
@@ -95,7 +94,6 @@ class ProductRepository {
         products.sort((a, b) => b.rating.rate.compareTo(a.rating.rate));
         break;
       default:
-      // No sorting
         break;
     }
     return products;

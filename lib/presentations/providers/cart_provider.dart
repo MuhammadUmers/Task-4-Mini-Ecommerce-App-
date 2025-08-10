@@ -1,4 +1,3 @@
-// lib/presentation/providers/cart_provider.dart
 import 'package:flutter/foundation.dart';
 import '../../data/models/cart_item.dart';
 import '../../data/models/product.dart';

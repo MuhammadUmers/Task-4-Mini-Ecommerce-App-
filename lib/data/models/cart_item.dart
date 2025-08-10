@@ -1,4 +1,3 @@
-// lib/data/models/cart_item.dart
 import 'product.dart';
 
 class CartItem {

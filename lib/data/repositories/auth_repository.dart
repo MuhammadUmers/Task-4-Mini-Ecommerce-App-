@@ -1,4 +1,3 @@
-// lib/data/repositories/auth_repository.dart
 import 'dart:convert';
 import '../models/user.dart';
 import 'package:miniecommerceapp/data/services/api_services.dart';
@@ -81,10 +80,7 @@ class AuthRepository {
     await _storageService.remove(AppConstants.keyUsername);
     await _storageService.remove(AppConstants.keyUserId);
   }
-
-  // Mock login for demo purposes
   Future<bool> mockLogin(String username, String password) async {
-    // Simulate network delay
     await Future.delayed(Duration(seconds: 1));
 
     if (username.isNotEmpty && password.isNotEmpty) {

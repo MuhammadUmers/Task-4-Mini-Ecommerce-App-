@@ -1,4 +1,3 @@
-// lib/presentation/screens/cart/checkout_screen.dart
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../providers/cart_provider.dart';
@@ -481,7 +480,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
       final cartProvider = Provider.of<CartProvider>(context, listen: false);
       final orderProvider = Provider.of<OrderProvider>(context, listen: false);
 
-      // Create shipping address
+      // shipping address
       final shippingAddress = '${_nameController.text}\n'
           '${_addressController.text}\n'
           '${_cityController.text}, ${_zipCodeController.text}\n'
@@ -557,9 +556,9 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
                   Navigator.of(context).pop(); // Close dialog
                   Navigator.of(context).popUntil((route) => route.isFirst); // Go to home
                 },
-                child: Text(
+                child: const Text(
                   'Continue Shopping',
-                  style: TextStyle(color: Colors.white),
+                  style:  TextStyle(color: Colors.white),
                 ),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Theme.of(context).primaryColor,

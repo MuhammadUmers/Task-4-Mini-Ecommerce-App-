@@ -1,4 +1,3 @@
-// lib/core/utils/helpers.dart
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
@@ -71,12 +70,12 @@ class Helpers {
     );
   }
 
-  // Hide loading dialog
+  //loading dialog
   static void hideLoadingDialog(BuildContext context) {
     Navigator.of(context).pop();
   }
 
-  // Show confirmation dialog
+  // confirmation dialog
   static Future<bool?> showConfirmationDialog(
       BuildContext context, {
         required String title,
@@ -143,7 +142,7 @@ class Helpers {
     return text[0].toUpperCase() + text.substring(1).toLowerCase();
   }
 
-  // Generate random string
+  // random string
   static String generateRandomString(int length) {
     const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
     return List.generate(length, (index) => chars[(DateTime.now().millisecondsSinceEpoch + index) % chars.length]).join();
@@ -233,16 +232,4 @@ class Helpers {
     FocusScope.of(context).unfocus();
   }
 
-  // Vibrate device
-  static void vibrate() {
-    // Note: You'll need to add haptic_feedback package for this to work
-    // HapticFeedback.lightImpact();
-  }
-
-  // Copy to clipboard
-  static void copyToClipboard(String text, BuildContext context) {
-    // Note: You'll need to add flutter/services import for this to work
-    // Clipboard.setData(ClipboardData(text: text));
-    // showSnackBar(context, 'Copied to clipboard');
-  }
 }
